@@ -5,3 +5,52 @@
 tags
 node_modules
 __pycache__
+
+
+#  FrontEnd
+vue_todo/public/todo
+vue_todo/www/todo.html
+
+
+# Logs
+vue_project/logs
+*.log
+vue_project/npm-debug.log*
+vue_project/yarn-debug.log*
+vue_project/yarn-error.log*
+vue_project/pnpm-debug.log*
+vue_project/lerna-debug.log*
+
+vue_project/node_modules
+vue_project/.DS_Store
+vue_project/dist
+vue_project/dist-ssr
+vue_project/coverage
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+*.tsbuildinfo
+
+.eslintcache
+
+# Cypress
+vue_project//cypress/videos/
+vue_project//cypress/screenshots/
+
+# Vitest
+vue_project/__screenshots__/
+
+# Vite
+*.timestamp-*-*.mjs
+
+# Vue Component Plugin Types
+*.d.ts
